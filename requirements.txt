@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+youtube-transcript-api
+python-dotenv
+crewai
+crewai-tools
